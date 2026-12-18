@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="World Link - 世界を、もっと近くに。">
+  <title>World Link | 世界を、もっと近くに。</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header">
+    <a href="#" class="logo">World Link</a>
+
+    <nav>
+      <a href="#about">World Linkとは</a>
+      <a href="#donations">寄付先</a>
+      <a href="#mypage">マイページ</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- メインビジュアル -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">CONNECT THE WORLD</p>
+        <h1>世界を、<br>もっと近くに。</h1>
+        <p>
+          あなたの小さな一歩が、<br>
+          世界の誰かの大きな力になる。
+        </p>
+        <a href="#donations" class="button">寄付先を探す</a>
+      </div>
+    </section>
+
+    <!-- World Linkとは -->
+    <section id="about" class="section">
+      <p class="eyebrow">ABOUT US</p>
+      <h2>World Linkとは</h2>
+
+      <p>
+        World Linkは、世界中の社会貢献活動と
+        支援したい人々をつなぐプラットフォームです。
+      </p>
+
+      <div class="features">
+        <article class="feature">
+          <h3>01. 選ぶ</h3>
+          <p>自分の関心や目的に合った支援先を探します。</p>
+        </article>
+
+        <article class="feature">
+          <h3>02. 支援する</h3>
+          <p>支援したい活動に寄付を行います。</p>
+        </article>
+
+        <article class="feature">
+          <h3>03. 知る</h3>
+          <p>寄付の使い道や活動の進捗を確認できます。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 寄付先一覧 -->
+    <section id="donations" class="section donation-section">
+      <p class="eyebrow">DONATION</p>
+      <h2>支援先を探す</h2>
+      <p>あなたが応援したい活動を選んでください。</p>
+
+      <div class="donation-list">
+
+        <article class="donation-card">
+          <div class="card-icon">🍚</div>
+          <h3>食料支援</h3>
+          <p>食料不足に直面する人々を支援します。</p>
+          <button class="button donate-button"
+            data-purpose="食料支援">
+            この活動を選ぶ
+          </button>
+        </article>
+
+        <article class="donation-card">
+          <div class="card-icon">📚</div>
+          <h3>教育支援</h3>
+          <p>すべての子どもたちに学ぶ機会を届けます。</p>
+          <button class="button donate-button"
+            data-purpose="教育支援">
+            この活動を選ぶ
+          </button>
+        </article>
+
+        <article class="donation-card">
+          <div class="card-icon">🌱</div>
+          <h3>環境保全</h3>
+          <p>自然環境や生態系を守る活動を支援します。</p>
+          <button class="button donate-button"
+            data-purpose="環境保全">
+            この活動を選ぶ
+          </button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 寄付金額 -->
+    <section id="donate" class="section">
+      <p class="eyebrow">SUPPORT</p>
+      <h2>支援内容を選ぶ</h2>
+
+      <p id="selectedPurpose">支援目的を選択してください。</p>
+
+      <div class="amount-list">
+        <button class="amount-button" data-amount="500">500円</button>
+        <button class="amount-button" data-amount="1000">1,000円</button>
+        <button class="amount-button" data-amount="3000">3,000円</button>
+        <button class="amount-button" data-amount="5000">5,000円</button>
+      </div>
+
+      <p>選択金額：<strong id="selectedAmount">未選択</strong></p>
+
+      <button id="donateConfirm" class="button">
+        支援内容を確認する
+      </button>
+
+      <p class="notice">
+        ※現在は操作確認用の試作品です。実際の決済は行われません。
+      </p>
+    </section>
+
+    <!-- マイページ -->
+    <section id="mypage" class="section mypage-section">
+      <p class="eyebrow">MY PAGE</p>
+      <h2>マイページ</h2>
+
+      <div id="authArea">
+        <p>ログインして活動を記録しましょう。</p>
+
+        <div class="auth-form">
+          <label for="authEmail">メールアドレス</label>
+          <input id="authEmail" type="email"
+            placeholder="メールアドレス">
+
+          <label for="authPassword">パスワード</label>
+          <input id="authPassword" type="password"
+            placeholder="パスワード">
+
+          <button id="loginButton" class="button">
+            ログイン
+          </button>
+
+          <button id="signupButton" class="button button-ghost">
+            新規登録
+          </button>
+        </div>
+
+        <p id="authMessage" role="status"></p>
+      </div>
+
+      <div id="userArea" hidden>
+        <p>ログイン中：</p>
+        <strong id="userEmail"></strong>
+        <button id="logoutButton" class="button button-ghost">
+          ログアウト
+        </button>
+      </div>
+
+      <div class="history">
+        <h3>支援履歴</h3>
+        <p>今後、あなたの支援履歴がここに表示されます。</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <h2>World Link</h2>
+    <p>世界を、もっと近くに。</p>
+    <p>&copy; 2026 World Link</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+
+</body>
+</html>
